@@ -1,62 +1,62 @@
 ---
-title: Editor Setup
+title: Redaktorun Quraşdırılması
 ---
 
 <Intro>
 
-A properly configured editor can make code clearer to read and faster to write. It can even help you catch bugs as you write them! If this is your first time setting up an editor or you're looking to tune up your current editor, we have a few recommendations.
+Düzgün tənzimlənmiş redaktor kodu oxumağı daha aydın, yazmağı isə daha sürətli edə bilər. Hətta kodu yazarkən baqları tutmağınıza da kömək edə bilər! Əgər redaktoru ilk dəfə quraşdırırsınızsa və ya mövcud redaktorunuzu təkmilləşdirmək istəyirsinizsə, bir neçə tövsiyəmiz var.
 
 </Intro>
 
 <YouWillLearn>
 
-* What the most popular editors are
-* How to format your code automatically
+* Ən populyar redaktorların hansılar olduğunu
+* Kodunuzu avtomatik olaraq necə formatlayacağınızı
 
 </YouWillLearn>
 
-## Your editor {/*your-editor*/}
+## Redaktorunuz {/*your-editor*/}
 
-[VS Code](https://code.visualstudio.com/) is one of the most popular editors in use today. It has a large marketplace of extensions and integrates well with popular services like GitHub. Most of the features listed below can be added to VS Code as extensions as well, making it highly configurable!
+[VS Code](https://code.visualstudio.com/) bu gün istifadə olunan ən populyar redaktorlardan biridir. Onun geniş genişlənmə bazarı var və GitHub kimi populyar xidmətlərlə yaxşı inteqrasiya olunur. Aşağıda sadalanan xüsusiyyətlərin əksəriyyətini VS Code-a genişlənmə kimi əlavə etmək mümkündür ki, bu da onu çox rahat tənzimlənən edir!
 
-Other popular text editors used in the React community include:
+React icmasında istifadə olunan digər populyar mətn redaktorlarına aşağıdakılar daxildir:
 
-* [WebStorm](https://www.jetbrains.com/webstorm/) is an integrated development environment designed specifically for JavaScript.
-* [Sublime Text](https://www.sublimetext.com/) has support for JSX and TypeScript, [syntax highlighting](https://stackoverflow.com/a/70960574/458193) and autocomplete built in.
-* [Vim](https://www.vim.org/) is a highly configurable text editor built to make creating and changing any kind of text very efficient. It is included as "vi" with most UNIX systems and with Apple OS X.
+* [WebStorm](https://www.jetbrains.com/webstorm/) xüsusi olaraq JavaScript üçün hazırlanmış inteqrasiya olunmuş inkişaf mühitidir (IDE).
+* [Sublime Text](https://www.sublimetext.com/) daxili olaraq JSX və TypeScript dəstəyinə, [sintaksis işıqlandırmasına](https://stackoverflow.com/a/70960574/458193) və avtomatik tamamlama funksiyasına malikdir.
+* [Vim](https://www.vim.org/) istənilən növ mətnin yaradılmasını və dəyişdirilməsini çox səmərəli etmək üçün qurulmuş, yüksək səviyyədə tənzimlənə bilən mətn redaktorudur. Əksər UNIX sistemlərində və Apple OS X-də "vi" adı ilə daxili olaraq gəlir.
 
-## Recommended text editor features {/*recommended-text-editor-features*/}
+## Tövsiyə olunan mətn redaktoru xüsusiyyətləri {/*recommended-text-editor-features*/}
 
-Some editors come with these features built in, but others might require adding an extension. Check to see what support your editor of choice provides to be sure!
+Bəzi redaktorlarda bu xüsusiyyətlər daxili olaraq mövcuddur, digərlərində isə genişlənmə əlavə etmək tələb oluna bilər. Əmin olmaq üçün seçdiyiniz redaktorun hansı dəstəyi təqdim etdiyini yoxlayın!
 
 ### Linting {/*linting*/}
 
-Code linters find problems in your code as you write, helping you fix them early. [ESLint](https://eslint.org/) is a popular, open source linter for JavaScript. 
+Kod linterləri kodu yazarkən oradakı problemləri tapır və onları erkən mərhələdə düzəltməyə kömək edir. [ESLint](https://eslint.org/) JavaScript üçün populyar, açıq mənbəli linterdir.
 
-* [Install ESLint with the recommended configuration for React](https://www.npmjs.com/package/eslint-config-react-app) (be sure you have [Node installed!](https://nodejs.org/en/download/current/))
-* [Integrate ESLint in VSCode with the official extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* [ESLint-i React üçün tövsiyə olunan konfiqurasiya ilə quraşdırın](https://www.npmjs.com/package/eslint-config-react-app) ([Node quraşdırıldığına](https://nodejs.org/en/download/current/) əmin olun!)
+* [ESLint-i rəsmi genişlənmə ilə VSCode-a inteqrasiya edin](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 
-**Make sure that you've enabled all the [`eslint-plugin-react-hooks`](https://www.npmjs.com/package/eslint-plugin-react-hooks) rules for your project.** They are essential and catch the most severe bugs early. The recommended [`eslint-config-react-app`](https://www.npmjs.com/package/eslint-config-react-app) preset already includes them.
+**Layihəniz üçün bütün [`eslint-plugin-react-hooks`](https://www.npmjs.com/package/eslint-plugin-react-hooks) qaydalarını aktivləşdirdiyinizə əmin olun.** Onlar çox vacibdir və ən ciddi baqları erkən mərhələdə tutur. Tövsiyə olunan [`eslint-config-react-app`](https://www.npmjs.com/package/eslint-config-react-app) konfiqurasiyası artıq bu qaydaları ehtiva edir.
 
-### Formatting {/*formatting*/}
+### Formatlama {/*formatting*/}
 
-The last thing you want to do when sharing your code with another contributor is get into a discussion about [tabs vs spaces](https://www.google.com/search?q=tabs+vs+spaces)! Fortunately, [Prettier](https://prettier.io/) will clean up your code by reformatting it to conform to preset, configurable rules. Run Prettier, and all your tabs will be converted to spaces—and your indentation, quotes, etc will also all be changed to conform to the configuration. In the ideal setup, Prettier will run when you save your file, quickly making these edits for you.
+Kodunuzu başqa bir töhfəçi ilə paylaşarkən istəyəcəyiniz ən son şey [tablar və boşluqlar](https://www.google.com/search?q=tabs+vs+spaces) mövzusunda mübahisəyə girməkdir! Xoşbəxtlikdən, [Prettier](https://prettier.io/) kodunuzu əvvəlcədən təyin edilmiş, tənzimlənə bilən qaydalara uyğun yenidən formatlayaraq səliqəyə salacaq. Prettier-i işə saldıqda bütün tablarınız boşluqlara çevriləcək — həmçinin abzaslarınız, dırnaq işarələriniz və s. konfiqurasiyaya uyğunlaşdırılacaq. İdeal quraşdırmada Prettier faylı yadda saxladığınız zaman avtomatik işə düşərək bu düzəlişləri sizin üçün dərhal edəcək.
 
-You can install the [Prettier extension in VSCode](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) by following these steps:
+Aşağıdakı addımları izləyərək VSCode-da [Prettier genişlənməsini](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) quraşdıra bilərsiniz:
 
-1. Launch VS Code
-2. Use Quick Open (press Ctrl/Cmd+P)
-3. Paste in `ext install esbenp.prettier-vscode`
-4. Press Enter
+1. VS Code-u açın
+2. Quick Open-dan istifadə edin (Ctrl/Cmd+P basın)
+3. `ext install esbenp.prettier-vscode` əmrini yapışdırın
+4. Enter basın
 
-#### Formatting on save {/*formatting-on-save*/}
+#### Yadda saxlayarkən formatlama {/*formatting-on-save*/}
 
-Ideally, you should format your code on every save. VS Code has settings for this!
+İdeal halda kodunuzu hər dəfə yadda saxlayanda formatlamalısınız. VS Code-da bunun üçün ayarlar mövcuddur!
 
-1. In VS Code, press `CTRL/CMD + SHIFT + P`.
-2. Type "settings"
-3. Hit Enter
-4. In the search bar, type "format on save"
-5. Be sure the "format on save" option is ticked!
+1. VS Code-da `CTRL/CMD + SHIFT + P` basın.
+2. "settings" yazın
+3. Enter basın
+4. Axtarış panelinə "format on save" yazın
+5. "format on save" seçiminin işarələndiyinə əmin olun!
 
-> If your ESLint preset has formatting rules, they may conflict with Prettier. We recommend disabling all formatting rules in your ESLint preset using [`eslint-config-prettier`](https://github.com/prettier/eslint-config-prettier) so that ESLint is *only* used for catching logical mistakes. If you want to enforce that files are formatted before a pull request is merged, use [`prettier --check`](https://prettier.io/docs/en/cli.html#--check) for your continuous integration.
+> Əgər ESLint konfiqurasiyanızda formatlama qaydaları varsa, onlar Prettier ilə ziddiyyət təşkil edə bilər. ESLint-in *yalnız* məntiqi səhvləri tutmaq üçün istifadə olunması üçün [`eslint-config-prettier`](https://github.com/prettier/eslint-config-prettier) istifadə edərək ESLint konfiqurasiyanızdakı bütün formatlama qaydalarını deaktiv etməyi tövsiyə edirik. Əgər pull request merge edilməzdən əvvəl faylların formatlandığını məcburi etmək istəyirsinizsə, davamlı inteqrasiya (CI) üçün [`prettier --check`](https://prettier.io/docs/en/cli.html#--check) əmrindən istifadə edin.
